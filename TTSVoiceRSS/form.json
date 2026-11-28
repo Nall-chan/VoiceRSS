@@ -2,7 +2,7 @@
     "elements": [
         {
             "name": "Apikey",
-            "type": "ValidationTextBox",
+            "type": "PasswordTextBox",
             "caption": "Apikey"
         },
         {
@@ -12,112 +12,7 @@
                     "name": "Language",
                     "type": "Select",
                     "caption": "Speech language",
-                    "options": [
-                        {
-                            "value": "ca-es",
-                            "label": "Catalan"
-                        },
-                        {
-                            "value": "zh-cn",
-                            "label": "Chinese (China)"
-                        },
-                        {
-                            "value": "zh-hk",
-                            "label": "Chinese (Hong Kong)"
-                        },
-                        {
-                            "value": "zh-tw",
-                            "label": "Chinese (Taiwan)"
-                        },
-                        {
-                            "value": "da-dk",
-                            "label": "Danish"
-                        },
-                        {
-                            "value": "nl-nl",
-                            "label": "Dutch"
-                        },
-                        {
-                            "value": "en-au",
-                            "label": "English (Australia)"
-                        },
-                        {
-                            "value": "en-ca",
-                            "label": "English (Canada)"
-                        },
-                        {
-                            "value": "en-gb",
-                            "label": "English (Great Britain)"
-                        },
-                        {
-                            "value": "en-in",
-                            "label": "English (India)"
-                        },
-                        {
-                            "value": "en-us",
-                            "label": "English (United States)"
-                        },
-                        {
-                            "value": "fi-fi",
-                            "label": "Finnish"
-                        },
-                        {
-                            "value": "fr-ca",
-                            "label": "French (Canada)"
-                        },
-                        {
-                            "value": "fr-fr",
-                            "label": "French (France)"
-                        },
-                        {
-                            "value": "de-de",
-                            "label": "German"
-                        },
-                        {
-                            "value": "it-it",
-                            "label": "Italian"
-                        },
-                        {
-                            "value": "ja-jp",
-                            "label": "Japanese"
-                        },
-                        {
-                            "value": "ko-kr",
-                            "label": "Korean"
-                        },
-                        {
-                            "value": "nb-no",
-                            "label": "Norwegian"
-                        },
-                        {
-                            "value": "pl-pl",
-                            "label": "Polish"
-                        },
-                        {
-                            "value": "pt-br",
-                            "label": "Portuguese (Brazil)"
-                        },
-                        {
-                            "value": "pt-pt",
-                            "label": "Portuguese (Portugal)"
-                        },
-                        {
-                            "value": "ru-ru",
-                            "label": "Russian"
-                        },
-                        {
-                            "value": "es-mx",
-                            "label": "Spanish (Mexico)"
-                        },
-                        {
-                            "value": "es-es",
-                            "label": "Spanish (Spain)"
-                        },
-                        {
-                            "value": "sv-se",
-                            "label": "Swedish (Sweden)"
-                        }
-                    ]
+                    "options": []
                 },
                 {
                     "name": "Speed",
@@ -128,8 +23,9 @@
                 },
                 {
                     "name": "Voice",
-                    "type": "ValidationTextBox",
-                    "caption": "Speech voice (empty for default voice)"
+                    "type": "Select",
+                    "caption": "Speech voice",
+                    "options": []
                 }
             ]
         },
@@ -139,26 +35,26 @@
                 {
                     "name": "Codec",
                     "type": "Select",
-                    "caption": "Codec",
+                    "caption": "Audio codec",
                     "options": [
                         {
-                            "label": "MP3",
+                            "caption": "MP3",
                             "value": "MP3"
                         },
                         {
-                            "label": "WAV",
+                            "caption": "WAV",
                             "value": "WAV"
                         },
                         {
-                            "label": "AAC",
+                            "caption": "AAC",
                             "value": "AAC"
                         },
                         {
-                            "label": "OGG",
+                            "caption": "OGG",
                             "value": "OGG"
                         },
                         {
-                            "label": "CAF",
+                            "caption": "CAF",
                             "value": "CAF"
                         }
                     ]
@@ -166,222 +62,300 @@
                 {
                     "name": "Sample",
                     "type": "Select",
-                    "caption": "Samplerate",
+                    "caption": "Audio format (sample rate, bit depth, channels)",
                     "options": [
                         {
-                            "value": "8khz_8bit_mono",
-                            "label": "8 kHz, 8 Bit, Mono"
+                            "caption": "8 kHz, 8 Bit, Mono",
+                            "value": "8khz_8bit_mono"
                         },
                         {
-                            "value": "8khz_8bit_stereo",
-                            "label": "8 kHz, 8 Bit, Stereo"
+                            "caption": "8 kHz, 8 Bit, Stereo",
+                            "value": "8khz_8bit_stereo"
                         },
                         {
-                            "value": "8khz_16bit_mono",
-                            "label": "8 kHz, 16 Bit, Mono"
+                            "caption": "8 kHz, 16 Bit, Mono",
+                            "value": "8khz_16bit_mono"
                         },
                         {
-                            "value": "8khz_16bit_stereo",
-                            "label": "8 kHz, 16 Bit, Stereo"
+                            "caption": "8 kHz, 16 Bit, Stereo",
+                            "value": "8khz_16bit_stereo"
                         },
                         {
-                            "value": "11khz_8bit_mono",
-                            "label": "11 kHz, 8 Bit, Mono"
+                            "caption": "11 kHz, 8 Bit, Mono",
+                            "value": "11khz_8bit_mono"
                         },
                         {
-                            "value": "11khz_8bit_stereo",
-                            "label": "11 kHz, 8 Bit, Stereo"
+                            "caption": "11 kHz, 8 Bit, Stereo",
+                            "value": "11khz_8bit_stereo"
                         },
                         {
-                            "value": "11khz_16bit_mono",
-                            "label": "11 kHz, 16 Bit, Mono"
+                            "caption": "11 kHz, 16 Bit, Mono",
+                            "value": "11khz_16bit_mono"
                         },
                         {
-                            "value": "11khz_16bit_stereo",
-                            "label": "11 kHz, 16 Bit, Stereo"
+                            "caption": "11 kHz, 16 Bit, Stereo",
+                            "value": "11khz_16bit_stereo"
                         },
                         {
-                            "value": "12khz_8bit_mono",
-                            "label": "12 kHz, 8 Bit, Mono"
+                            "caption": "12 kHz, 8 Bit, Mono",
+                            "value": "12khz_8bit_mono"
                         },
                         {
-                            "value": "12khz_8bit_stereo",
-                            "label": "12 kHz, 8 Bit, Stereo"
+                            "caption": "12 kHz, 8 Bit, Stereo",
+                            "value": "12khz_8bit_stereo"
                         },
                         {
-                            "value": "12khz_16bit_mono",
-                            "label": "12 kHz, 16 Bit, Mono"
+                            "caption": "12 kHz, 16 Bit, Mono",
+                            "value": "12khz_16bit_mono"
                         },
                         {
-                            "value": "12khz_16bit_stereo",
-                            "label": "12 kHz, 16 Bit, Stereo"
+                            "caption": "12 kHz, 16 Bit, Stereo",
+                            "value": "12khz_16bit_stereo"
                         },
                         {
-                            "value": "16khz_8bit_mono",
-                            "label": "16 kHz, 8 Bit, Mono"
+                            "caption": "16 kHz, 8 Bit, Mono",
+                            "value": "16khz_8bit_mono"
                         },
                         {
-                            "value": "16khz_8bit_stereo",
-                            "label": "16 kHz, 8 Bit, Stereo"
+                            "caption": "16 kHz, 8 Bit, Stereo",
+                            "value": "16khz_8bit_stereo"
                         },
                         {
-                            "value": "16khz_16bit_mono",
-                            "label": "16 kHz, 16 Bit, Mono"
+                            "caption": "16 kHz, 16 Bit, Mono",
+                            "value": "16khz_16bit_mono"
                         },
                         {
-                            "value": "16khz_16bit_stereo",
-                            "label": "16 kHz, 16 Bit, Stereo"
+                            "caption": "16 kHz, 16 Bit, Stereo",
+                            "value": "16khz_16bit_stereo"
                         },
                         {
-                            "value": "22khz_8bit_mono",
-                            "label": "22 kHz, 8 Bit, Mono"
+                            "caption": "22 kHz, 8 Bit, Mono",
+                            "value": "22khz_8bit_mono"
                         },
                         {
-                            "value": "22khz_8bit_stereo",
-                            "label": "22 kHz, 8 Bit, Stereo"
+                            "caption": "22 kHz, 8 Bit, Stereo",
+                            "value": "22khz_8bit_stereo"
                         },
                         {
-                            "value": "22khz_16bit_mono",
-                            "label": "22 kHz, 16 Bit, Mono"
+                            "caption": "22 kHz, 16 Bit, Mono",
+                            "value": "22khz_16bit_mono"
                         },
                         {
-                            "value": "22khz_16bit_stereo",
-                            "label": "22 kHz, 16 Bit, Stereo"
+                            "caption": "22 kHz, 16 Bit, Stereo",
+                            "value": "22khz_16bit_stereo"
                         },
                         {
-                            "value": "24khz_8bit_mono",
-                            "label": "24 kHz, 8 Bit, Mono"
+                            "caption": "24 kHz, 8 Bit, Mono",
+                            "value": "24khz_8bit_mono"
                         },
                         {
-                            "value": "24khz_8bit_stereo",
-                            "label": "24 kHz, 8 Bit, Stereo"
+                            "caption": "24 kHz, 8 Bit, Stereo",
+                            "value": "24khz_8bit_stereo"
                         },
                         {
-                            "value": "24khz_16bit_mono",
-                            "label": "24 kHz, 16 Bit, Mono"
+                            "caption": "24 kHz, 16 Bit, Mono",
+                            "value": "24khz_16bit_mono"
                         },
                         {
-                            "value": "24khz_16bit_stereo",
-                            "label": "24 kHz, 16 Bit, Stereo"
+                            "caption": "24 kHz, 16 Bit, Stereo",
+                            "value": "24khz_16bit_stereo"
                         },
                         {
-                            "value": "32khz_8bit_mono",
-                            "label": "32 kHz, 8 Bit, Mono"
+                            "caption": "32 kHz, 8 Bit, Mono",
+                            "value": "32khz_8bit_mono"
                         },
                         {
-                            "value": "32khz_8bit_stereo",
-                            "label": "32 kHz, 8 Bit, Stereo"
+                            "caption": "32 kHz, 8 Bit, Stereo",
+                            "value": "32khz_8bit_stereo"
                         },
                         {
-                            "value": "32khz_16bit_mono",
-                            "label": "32 kHz, 16 Bit, Mono"
+                            "caption": "32 kHz, 16 Bit, Mono",
+                            "value": "32khz_16bit_mono"
                         },
                         {
-                            "value": "32khz_16bit_stereo",
-                            "label": "32 kHz, 16 Bit, Stereo"
+                            "caption": "32 kHz, 16 Bit, Stereo",
+                            "value": "32khz_16bit_stereo"
                         },
                         {
-                            "value": "44khz_8bit_mono",
-                            "label": "44 kHz, 8 Bit, Mono"
+                            "caption": "44 kHz, 8 Bit, Mono",
+                            "value": "44khz_8bit_mono"
                         },
                         {
-                            "value": "44khz_8bit_stereo",
-                            "label": "44 kHz, 8 Bit, Stereo"
+                            "caption": "44 kHz, 8 Bit, Stereo",
+                            "value": "44khz_8bit_stereo"
                         },
                         {
-                            "value": "44khz_16bit_mono",
-                            "label": "44 kHz, 16 Bit, Mono"
+                            "caption": "44 kHz, 16 Bit, Mono",
+                            "value": "44khz_16bit_mono"
                         },
                         {
-                            "value": "44khz_16bit_stereo",
-                            "label": "44 kHz, 16 Bit, Stereo"
+                            "caption": "44 kHz, 16 Bit, Stereo",
+                            "value": "44khz_16bit_stereo"
                         },
                         {
-                            "value": "48khz_8bit_mono",
-                            "label": "48 kHz, 8 Bit, Mono"
+                            "caption": "48 kHz, 8 Bit, Mono",
+                            "value": "48khz_8bit_mono"
                         },
                         {
-                            "value": "48khz_8bit_stereo",
-                            "label": "48 kHz, 8 Bit, Stereo"
+                            "caption": "48 kHz, 8 Bit, Stereo",
+                            "value": "48khz_8bit_stereo"
                         },
                         {
-                            "value": "48khz_16bit_mono",
-                            "label": "48 kHz, 16 Bit, Mono"
+                            "caption": "48 kHz, 16 Bit, Mono",
+                            "value": "48khz_16bit_mono"
                         },
                         {
-                            "value": "48khz_16bit_stereo",
-                            "label": "48 kHz, 16 Bit, Stereo"
+                            "caption": "48 kHz, 16 Bit, Stereo",
+                            "value": "48khz_16bit_stereo"
                         },
                         {
-                            "value": "alaw_8khz_mono",
-                            "label": "ALaw, 8 kHz, Mono"
+                            "caption": "ALaw, 8 kHz, Mono",
+                            "value": "alaw_8khz_mono"
                         },
                         {
-                            "value": "alaw_8khz_stereo",
-                            "label": "ALaw, 8 kHz, Stereo"
+                            "caption": "ALaw, 8 kHz, Stereo",
+                            "value": "alaw_8khz_stereo"
                         },
                         {
-                            "value": "alaw_11khz_mono",
-                            "label": "ALaw, 11 kHz, Mono"
+                            "caption": "ALaw, 11 kHz, Mono",
+                            "value": "alaw_11khz_mono"
                         },
                         {
-                            "value": "alaw_11khz_stereo",
-                            "label": "ALaw, 11 kHz, Stereo"
+                            "caption": "ALaw, 11 kHz, Stereo",
+                            "value": "alaw_11khz_stereo"
                         },
                         {
-                            "value": "alaw_22khz_mono",
-                            "label": "ALaw, 22 kHz, Mono"
+                            "caption": "ALaw, 22 kHz, Mono",
+                            "value": "alaw_22khz_mono"
                         },
                         {
-                            "value": "alaw_22khz_stereo",
-                            "label": "ALaw, 22 kHz, Stereo"
+                            "caption": "ALaw, 22 kHz, Stereo",
+                            "value": "alaw_22khz_stereo"
                         },
                         {
-                            "value": "alaw_44khz_mono",
-                            "label": "ALaw, 44 kHz, Mono"
+                            "caption": "ALaw, 44 kHz, Mono",
+                            "value": "alaw_44khz_mono"
                         },
                         {
-                            "value": "alaw_44khz_stereo",
-                            "label": "ALaw, 44 kHz, Stereo"
+                            "caption": "ALaw, 44 kHz, Stereo",
+                            "value": "alaw_44khz_stereo"
                         },
                         {
-                            "value": "ulaw_8khz_mono",
-                            "label": "uLaw, 8 kHz, Mono"
+                            "caption": "uLaw, 8 kHz, Mono",
+                            "value": "ulaw_8khz_mono"
                         },
                         {
-                            "value": "ulaw_8khz_stereo",
-                            "label": "uLaw, 8 kHz, Stereo"
+                            "caption": "uLaw, 8 kHz, Stereo",
+                            "value": "ulaw_8khz_stereo"
                         },
                         {
-                            "value": "ulaw_11khz_mono",
-                            "label": "uLaw, 11 kHz, Mono"
+                            "caption": "uLaw, 11 kHz, Mono",
+                            "value": "ulaw_11khz_mono"
                         },
                         {
-                            "value": "ulaw_11khz_stereo",
-                            "label": "uLaw, 11 kHz, Stereo"
+                            "caption": "uLaw, 11 kHz, Stereo",
+                            "value": "ulaw_11khz_stereo"
                         },
                         {
-                            "value": "ulaw_22khz_mono",
-                            "label": "uLaw, 22 kHz, Mono"
+                            "caption": "uLaw, 22 kHz, Mono",
+                            "value": "ulaw_22khz_mono"
                         },
                         {
-                            "value": "ulaw_22khz_stereo",
-                            "label": "uLaw, 22 kHz, Stereo"
+                            "caption": "uLaw, 22 kHz, Stereo",
+                            "value": "ulaw_22khz_stereo"
                         },
                         {
-                            "value": "ulaw_44khz_mono",
-                            "label": "uLaw, 44 kHz, Mono"
+                            "caption": "uLaw, 44 kHz, Mono",
+                            "value": "ulaw_44khz_mono"
                         },
                         {
-                            "value": "ulaw_44khz_stereo",
-                            "label": "uLaw, 44 kHz, Stereo"
+                            "caption": "uLaw, 44 kHz, Stereo",
+                            "value": "ulaw_44khz_stereo"
                         }
                     ]
+                }
+            ]
+        },
+        {
+            "name": "MediaDescription",
+            "type": "CheckBox",
+            "caption": "Write the spoken text into the description of the media object"
+        },
+        {
+            "type": "Select",
+            "name": "DailyLimit",
+            "caption": "VoiceRSS plan (daily requests)",
+            "width": "350px",
+            "options": [
+                {
+                    "caption": "Free (350 per day)",
+                    "value": 350
+                },
+                {
+                    "caption": "Advanced (1,000 per day)",
+                    "value": 1000
+                },
+                {
+                    "caption": "Premium (5,500 per day)",
+                    "value": 5500
+                },
+                {
+                    "caption": "Premium Plus (20,000 per day)",
+                    "value": 20000
+                },
+                {
+                    "caption": "Business (100,000 per day)",
+                    "value": 100000
+                },
+                {
+                    "caption": "Enterprise (unlimited)",
+                    "value": 0
+                }
+            ]
+        },
+        {
+            "type": "Label",
+            "caption": "The request counter only counts requests of this instance. With the plan Enterprise (unlimited) the variable for the remaining requests is deleted."
+        },
+        {
+            "type": "ExpansionPanel",
+            "caption": "Expert settings",
+            "items": [
+                {
+                    "name": "AllowAnyPath",
+                    "type": "CheckBox",
+                    "caption": "Allow writing files outside of the Symcon data directory"
                 }
             ]
         }
     ],
     "actions": [
+        {
+            "type": "Label",
+            "caption": "Test with the saved settings (downloads the generated audio file):"
+        },
+        {
+            "type": "RowLayout",
+            "items": [
+                {
+                    "type": "ValidationTextBox",
+                    "name": "TestText",
+                    "caption": "Test text",
+                    "width": "500px"
+                },
+                {
+                    "type": "Button",
+                    "name": "TestButton",
+                    "caption": "Download test audio",
+                    "onClick": "",
+                    "download": "VoiceRSS-Test.mp3"
+                }
+            ]
+        },
+        {
+            "type": "Label",
+            "caption": "  "
+        },
         {
             "type": "Label",
             "caption": "Get your plan for Text-to-speech Online Services at: https://www.voicerss.org/pricing/"
@@ -420,6 +394,21 @@
             "code": 104,
             "icon": "inactive",
             "caption": "no Api-Key"
+        },
+        {
+            "code": 201,
+            "icon": "error",
+            "caption": "Api-Key invalid or account inactive"
+        },
+        {
+            "code": 202,
+            "icon": "error",
+            "caption": "Subscription expired or request limit exceeded"
+        },
+        {
+            "code": 203,
+            "icon": "error",
+            "caption": "Voice does not match the selected language"
         }
     ]
 }

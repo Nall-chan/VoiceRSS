@@ -3,10 +3,10 @@
     "author": "Michael Tröger",
     "name": "TTS VoiceRSS Library",
     "url": "https://github.com/Nall-chan/VoiceRSS",
-    "version": "2.22",
-    "build": 124,
-    "date": 1765128085,
+    "version": "2.30",
+    "build": 125,
+    "date": 1795865488,
     "compatibility": {
         "version": "8.1"
     }
-}
+}
