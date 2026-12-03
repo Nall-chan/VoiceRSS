@@ -507,7 +507,7 @@ class TTSVoiceRSS extends IPSModuleStrict
      */
     private function ReturnsBase64(): bool
     {
-        return Api::IsRustRevision(IPS_GetKernelRevision());
+        return Api::IsRustVersion(IPS_GetKernelVersion());
     }
 
     /**

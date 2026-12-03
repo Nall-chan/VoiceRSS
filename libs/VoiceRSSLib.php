@@ -316,17 +316,16 @@ class Api
     }
 
     /**
-     * Prüft anhand der Kernel-Revision, ob es sich um die Rust-Edition von Symcon handelt.
-     * Die Rust-Edition liefert eine Revision mit dem Präfix 'rust-' (live geprüft, Symcon 9.1).
+     * Prüft anhand der Kernel-Version, ob es sich um die Rust-Edition von Symcon handelt (ab Symcon 10.0).
      * Sie verlangt gültiges UTF-8 als Rückgabewert von Instanz-Funktionen, Binärdaten sind dort nicht möglich.
      *
-     * @param string $Revision Ergebnis von IPS_GetKernelRevision
+     * @param string $Version Ergebnis von IPS_GetKernelVersion
      *
      * @return bool True bei der Rust-Edition.
      */
-    public static function IsRustRevision(string $Revision): bool
+    public static function IsRustVersion(string $Version): bool
     {
-        return str_starts_with(strtolower($Revision), 'rust-');
+        return version_compare($Version, '10.0', '>=');
     }
 
     /**

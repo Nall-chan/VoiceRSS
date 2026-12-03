@@ -498,12 +498,15 @@ class VoiceRSSTest extends TestCase
         $this->assertSame(date('Y-m-d'), $Intf->GetPersistence()['attributes'][Attribute::CounterDate]);
     }
 
-    public function testIsRustRevision(): void
+    public function testIsRustVersion(): void
     {
-        $this->assertTrue(Api::IsRustRevision('rust-f1a912ca4730d0a05be62c548b0098d6617af16a'));
-        $this->assertTrue(Api::IsRustRevision('RUST-abc'));
-        $this->assertFalse(Api::IsRustRevision('e4b85ff1670f4c936db014d8b6540b2a38776e50'));
-        $this->assertFalse(Api::IsRustRevision(''));
+        $this->assertTrue(Api::IsRustVersion('10.0'));
+        $this->assertTrue(Api::IsRustVersion('10.1'));
+        $this->assertTrue(Api::IsRustVersion('11.0'));
+        $this->assertFalse(Api::IsRustVersion('9.1'));
+        $this->assertFalse(Api::IsRustVersion('9.10'));
+        $this->assertFalse(Api::IsRustVersion('5.2'));
+        $this->assertFalse(Api::IsRustVersion(''));
     }
 
     public function testConfigurationFormTestButton(): void
